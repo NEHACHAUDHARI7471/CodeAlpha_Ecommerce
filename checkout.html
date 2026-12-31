@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Shopping Store</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="cart.html">Cart</a>
+        </nav>
+    </header>
+
+    <section class="products">
+        <h2>Checkout</h2>
+
+        <form id="checkout-form">
+
+            <input type="text" id="customer-name"
+                placeholder="Enter Your Name" required>
+
+            <br><br>
+
+            <input type="email" id="customer-email"
+                placeholder="Enter Your Email" required>
+
+            <br><br>
+
+            <input type="tel" id="customer-phone"
+                placeholder="Enter Your Phone Number"
+                pattern="[0-9]{10}" required>
+
+            <br><br>
+
+            <textarea id="customer-address"
+                placeholder="Enter Your Address" required></textarea>
+
+            <br><br>
+
+            <button type="submit">Place Order</button>
+
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
